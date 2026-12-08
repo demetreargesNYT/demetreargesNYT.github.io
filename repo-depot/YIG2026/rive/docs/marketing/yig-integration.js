@@ -97,8 +97,8 @@ function load(i) {
         requestAnimationFrame(() => requestAnimationFrame(() => {
           if (i !== shown) f.rive.pause();
           if (i + 1 < FILES.length && !files[i + 1]) load(i + 1);
+          resolve();
         }));
-        resolve();
       },
     });
   });
